@@ -17,6 +17,7 @@
 </a>
 
 
+<p>
 Visit my portfolio website: [heyompatil.me](https://heyompatil.me/?utm_source=github&utm_medium=readme)
 
 <p>
@@ -27,4 +28,4 @@ Visit my portfolio website: [heyompatil.me](https://heyompatil.me/?utm_source=gi
     </picture>
   </a>
 </p>
-
+</p>
